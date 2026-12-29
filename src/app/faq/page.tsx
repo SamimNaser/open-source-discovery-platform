@@ -28,8 +28,7 @@ export default function FaqPage() {
       <div className="page-header">
         <h1>FAQ</h1>
         <p className="mb-8">
-          Quick answers to common questions about using, listing on, and
-          contributing to this site.
+          Quick answers about this site, listing a project and contributing.
         </p>
       </div>
 
@@ -37,7 +36,7 @@ export default function FaqPage() {
         <section className="py-6">
           <h2 className="mt-0">What is this site?</h2>
           <p>
-            A directory that connects smaller open source projects with people
+            A directory that connects small open source projects with people
             looking to contribute. Read more in{" "}
             <Link className="link" href="/#why-this-exists">
               Why this exists
@@ -106,11 +105,11 @@ export default function FaqPage() {
         <section className="py-6">
           <h2 className="mt-0">How do I change, remove or report a listing?</h2>
           <p>
-            Maintainers and visitors can{" "}
             <a className="link" href={listingIssueUrl}>
-              open a GitHub listing issue
-            </a>{" "}
-            saying which project and what should change.
+              Open a GitHub listing issue
+            </a>
+            , saying which project it is and what should change, or which rule
+            it breaks.
           </p>
         </section>
 
@@ -143,7 +142,7 @@ export default function FaqPage() {
             <a className="link" href={`${repoUrl}/blob/main/CONTRIBUTING.md`}>
               contributing guide
             </a>{" "}
-            and check this repository&apos;s{" "}
+            and pick one of the site&apos;s{" "}
             <a
               className="link"
               href={`${repoUrl}/issues?q=is%3Aopen+label%3A%22good+first+issue%22`}
@@ -158,9 +157,9 @@ export default function FaqPage() {
           <h2 className="mt-0">How do I get in touch?</h2>
           <p>
             <a className="link" href={`${repoUrl}/issues/new/choose`}>
-              Open a GitHub issue
-            </a>{" "}
-            in this repository. Without a GitHub account, go to{" "}
+              Open an issue in the site&apos;s GitHub repository
+            </a>
+            . Without a GitHub account, go to{" "}
             <a className="link" href="https://github.com/hannahro15">
               github.com/hannahro15
             </a>

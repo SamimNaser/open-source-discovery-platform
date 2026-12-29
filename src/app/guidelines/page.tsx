@@ -1,4 +1,3 @@
-
 import type { Metadata } from "next";
 import Link from "next/link";
 import { listingIssueUrl } from "@/lib/site";
@@ -47,9 +46,9 @@ export default function Guidelines() {
         something from &quot;Good to have&quot; can still be listed.
       </p>
 
-      <h2>Smaller projects only</h2>
+      <h2>Small projects only</h2>
       <p>
-        This site is for smaller, lesser-known projects. Large, well-known
+        This site is for small, lesser-known projects. Large, well-known
         projects (for example programming languages, major frameworks, or
         projects run by big companies or foundations) aren&apos;t listed,
         because they already get plenty of attention.
