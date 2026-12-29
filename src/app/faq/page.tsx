@@ -168,6 +168,27 @@ export default function FaqPage() {
           </p>
         </section>
       </div>
+
+      <section
+        id="support"
+        className="mx-auto mt-8 max-w-3xl rounded-lg border border-black/10 bg-white p-6"
+      >
+        <h2 className="mt-0">Support the project</h2>
+        <p className="mb-3">
+          Open Source Discovery Platform is free, with no ads or tracking, and
+          run by one person in their spare time. If it&apos;s helped you find a
+          project or contributors, you can sponsor it on GitHub.
+        </p>
+        <p className="mb-4">
+          Sponsoring doesn&apos;t affect which projects are listed.
+        </p>
+        <a
+          className="btn focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600"
+          href="https://github.com/sponsors/hannahro15"
+        >
+          Sponsor hannahro15
+        </a>
+      </section>
     </div>
   );
 }
