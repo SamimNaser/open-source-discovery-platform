@@ -1,0 +1,173 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import {
+  feedAlternates,
+  listingIssueUrl,
+  repoUrl,
+  sharedOpenGraph,
+} from "@/lib/site";
+
+const description =
+  "Short answers to common questions about the Open Source Discovery Platform, listing projects, contributing, and getting in touch.";
+
+export const metadata: Metadata = {
+  title: "FAQ",
+  description,
+  alternates: { canonical: "/faq", ...feedAlternates },
+  openGraph: {
+    ...sharedOpenGraph,
+    url: "/faq",
+    title: "FAQ",
+    description,
+  },
+};
+
+export default function FaqPage() {
+  return (
+    <div className="page">
+      <div className="page-header">
+        <h1>FAQ</h1>
+        <p className="mb-8">
+          Quick answers to common questions about using, listing on, and
+          contributing to this site.
+        </p>
+      </div>
+
+      <div className="mx-auto max-w-3xl divide-y divide-black/10 rounded-lg border border-black/10 bg-white px-6">
+        <section className="py-6">
+          <h2 className="mt-0">What is this site?</h2>
+          <p>
+            A directory that connects smaller open source projects with people
+            looking to contribute. Read more in{" "}
+            <Link className="link" href="/#why-this-exists">
+              Why this exists
+            </Link>{" "}
+            on the home page.
+          </p>
+        </section>
+
+        <section className="py-6">
+          <h2 className="mt-0">Is it free?</h2>
+          <p>
+            Yes, for contributors and for the projects listed. There are no ads
+            or tracking.
+          </p>
+        </section>
+
+        <section className="py-6">
+          <h2 className="mt-0">What projects can be listed?</h2>
+          <p>
+            Public open source projects with a licence and a contributing guide.
+            See the full rules on{" "}
+            <Link className="link" href="/guidelines">
+              What can be listed
+            </Link>
+            .
+          </p>
+        </section>
+
+        <section className="py-6">
+          <h2 className="mt-0">Why only small projects?</h2>
+          <p>
+            Large, well-known projects already get plenty of attention. Under
+            500 stars is a rough guide, not a hard rule.
+          </p>
+        </section>
+
+        <section className="py-6">
+          <h2 className="mt-0">Are listed projects checked?</h2>
+          <p>
+            The site owner looks at each one before listing it. A listing
+            isn&apos;t an endorsement, so read a project&apos;s own guides
+            before you take part.
+          </p>
+        </section>
+
+        <section className="py-6">
+          <h2 className="mt-0">How do I list my project?</h2>
+          <p>
+            Send in your repository details using the{" "}
+            <Link className="link" href="/submit-project">
+              Submit a project
+            </Link>{" "}
+            page.
+          </p>
+        </section>
+
+        <section className="py-6">
+          <h2 className="mt-0">Will I hear back after submitting?</h2>
+          <p>
+            If your project is listed, you&apos;ll see it on the projects page.
+            The site is run by one person, so there isn&apos;t a reply to every
+            submission.
+          </p>
+        </section>
+
+        <section className="py-6">
+          <h2 className="mt-0">How do I change, remove or report a listing?</h2>
+          <p>
+            Maintainers and visitors can{" "}
+            <a className="link" href={listingIssueUrl}>
+              open a GitHub listing issue
+            </a>{" "}
+            saying which project and what should change.
+          </p>
+        </section>
+
+        <section className="py-6">
+          <h2 className="mt-0">Do I need to be a coder?</h2>
+          <p>
+            No. Some projects also need help with things like design,
+            accessibility and testing.
+          </p>
+        </section>
+
+        <section className="py-6">
+          <h2 className="mt-0">
+            I&apos;m new to open source. Where do I start?
+          </h2>
+          <p>
+            Start by browsing the{" "}
+            <Link className="link" href="/projects">
+              projects page
+            </Link>{" "}
+            and looking for repositories with open <code>good first issue</code>{" "}
+            or <code>help wanted</code> issues.
+          </p>
+        </section>
+
+        <section className="py-6">
+          <h2 className="mt-0">Can I help build this site?</h2>
+          <p>
+            Yes! Read the{" "}
+            <a className="link" href={`${repoUrl}/blob/main/CONTRIBUTING.md`}>
+              contributing guide
+            </a>{" "}
+            and check this repository&apos;s{" "}
+            <a
+              className="link"
+              href={`${repoUrl}/issues?q=is%3Aopen+label%3A%22good+first+issue%22`}
+            >
+              good first issues
+            </a>
+            .
+          </p>
+        </section>
+
+        <section className="py-6">
+          <h2 className="mt-0">How do I get in touch?</h2>
+          <p>
+            <a className="link" href={`${repoUrl}/issues/new/choose`}>
+              Open a GitHub issue
+            </a>{" "}
+            in this repository. Without a GitHub account, go to{" "}
+            <a className="link" href="https://github.com/hannahro15">
+              github.com/hannahro15
+            </a>
+            , which links to LinkedIn.
+          </p>
+        </section>
+      </div>
+    </div>
+  );
+}

@@ -37,7 +37,7 @@ export default function Home() {
           <li>Your project is listed on the projects page.</li>
         </ol>
       </div>
-      <section className="mx-auto max-w-2xl text-left">
+      <section id="why-this-exists" className="mx-auto max-w-2xl text-left">
         <h2>Why this exists</h2>
         <p className="mb-4">
           Small open source projects often struggle to get noticed, because the
@@ -54,6 +54,13 @@ export default function Home() {
           <Link href="/feed.xml" className="underline">
             Follow new projects with RSS
           </Link>
+        </p>
+        <p className="mt-4">
+          Got a question?{" "}
+          <Link href="/faq" className="link">
+            Read the FAQ
+          </Link>
+          .
         </p>
       </section>
     </div>
