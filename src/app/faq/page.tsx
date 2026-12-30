@@ -127,12 +127,16 @@ export default function FaqPage() {
             I&apos;m new to open source. Where do I start?
           </h2>
           <p>
-            Start by browsing the{" "}
+            Read our{" "}
+            <Link className="link" href="/new-to-open-source">
+              New to open source?
+            </Link>{" "}
+            guide, then browse the{" "}
             <Link className="link" href="/projects">
               projects page
             </Link>{" "}
-            and looking for repositories with open <code>good first issue</code>{" "}
-            or <code>help wanted</code> issues.
+            and look for repositories with open <code>good first issue</code> or{" "}
+            <code>help wanted</code> issues.
           </p>
         </section>
 
