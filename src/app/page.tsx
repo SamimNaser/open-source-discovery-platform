@@ -36,6 +36,13 @@ export default function Home() {
           <li>Your submission is reviewed.</li>
           <li>Your project is listed on the projects page.</li>
         </ol>
+        <p className="mb-4 text-center text-sm">
+          New to open source?{" "}
+          <Link href="/new-to-open-source" className="link">
+            Read the getting started guide
+          </Link>
+          .
+        </p>
       </div>
       <section id="why-this-exists" className="mx-auto max-w-2xl text-left">
         <h2>Why this exists</h2>

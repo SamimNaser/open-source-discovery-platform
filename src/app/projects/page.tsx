@@ -37,7 +37,11 @@ export default function Projects() {
         <h1>Open Source Projects</h1>
         <p className="mx-auto max-w-2xl text-black/75">
           Browse open source projects and filter by language, topic, and kind of
-          help.
+          help. New to open source?{" "}
+          <Link href="/new-to-open-source" className="link font-medium">
+            Read the getting started guide
+          </Link>
+          .
         </p>
       </div>
       {projects.length === 0 ? (
