@@ -20,7 +20,13 @@ function subscribeToDayChange(onChange: () => void) {
   return () => window.clearTimeout(timer);
 }
 
-export function ProjectAddedDate({ addedOn }: { addedOn: string }) {
+export function ProjectAddedDate({
+  addedOn,
+  prefix = "Added ",
+}: {
+  addedOn: string;
+  prefix?: string;
+}) {
   const fullDate = formatDate(addedOn);
   // ISO date-only strings start at midnight UTC. Keep the full date through hydration.
   const today = useSyncExternalStore(
@@ -38,7 +44,8 @@ export function ProjectAddedDate({ addedOn }: { addedOn: string }) {
 
   return (
     <time dateTime={addedOn} title={fullDate}>
-      Added {label}
+      {prefix}
+      {label}
     </time>
   );
 }

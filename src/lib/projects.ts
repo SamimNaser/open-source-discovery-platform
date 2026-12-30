@@ -14,6 +14,8 @@ export interface Project {
   helpTypes: HelpType[];
   topics: string[];
   language?: string;
+  licence?: string;
+  lastUpdated?: string;
 }
 
 // JSON imports type `helpTypes` as plain strings, so narrow them here.
